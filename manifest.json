@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "omarigctld",
+  "name": "OmaRigctld",
+  "version": "0.1.0",
+  "author": "tgrossner",
+  "license": "MIT",
+  "description": "Configure, start, stop, and inspect the local Hamlib rigctld daemon from the Omarchy bar.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "OmaRigctld",
+    "description": "Show rigctld status and configure its radio connection.",
+    "category": "Utilities",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
